@@ -1,0 +1,2 @@
+# TrendPack — ZERO runtime dependencies (Python 3.9+ stdlib only).
+# urllib for HTTP, json/sqlite-free JSONL storage, http.server for local status.

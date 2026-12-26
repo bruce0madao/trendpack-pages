@@ -1,0 +1,3 @@
+{"topics": 5, "notes": "hn:5;reddit:ERR HTTPError;trends:10;ph:5", "ts": 1798297892, "event": "scan_done"}
+{"topic": "ted danson", "file": "C:\\Users\\ThinkPad\\AppData\\Local\\hermes\\profiles\\quant\\cache\\scratch\\trendpack-pages\\data\\packs\\2026-12-26_ted-danson.json", "ts": 1798297892, "event": "pack_created"}
+{"chars": 1006, "ts": 1798297892, "event": "digest_built"}

@@ -1,0 +1,86 @@
+[
+  {
+    "title": "OpenAI Skydive clone wave: freefall hits 28K stars in 5 days (voice + screen agent for macOS, open source)",
+    "url": "https://github.com/walidboulanouar/freefall",
+    "score": 28195,
+    "source": "github",
+    "source_score": 28195,
+    "ts": 1766000000,
+    "facts": [
+      "28,195 stars in ~5 days; opensky 5.2K, DeskDive 2.6K in the same wave",
+      "Voice-controlled desktop agents went from OpenAI-only to a 3-repo open-source race"
+    ]
+  },
+  {
+    "title": "Product Hunt weekly: AI agents move from chat to action — Rook (407 pts) + Agnost Evals (370 pts) make agent QA a category",
+    "url": "https://www.shareuhack.com/en/posts/product-hunt-weekly-2026-12-10",
+    "score": 407,
+    "source": "producthunt",
+    "source_score": 407,
+    "ts": 1765900000,
+    "facts": [
+      "5+ agent-assurance products launched in 2 weeks (Rook, Evals, PandaProbe, Lenz, Otari)",
+      "Enterprise pricing $49-$499/mo leaves the $9 solo-creator tier open"
+    ]
+  },
+  {
+    "title": "Telegram now shares 50% of channel ad revenue (1,000+ subscribers), paid in Gram",
+    "url": "https://tginsider.io/en/blog/telegram-channel-monetization/",
+    "score": 900,
+    "source": "web",
+    "source_score": 900,
+    "ts": 1765950000,
+    "facts": [
+      "Public channels >=1,000 subs: 50% ad rev share via Fragment",
+      "Plus Stars paid subs / paid posts / suggested posts = second income layer"
+    ]
+  },
+  {
+    "title": "Indie revenue index (13,047 products, payment-verified): only 45.8% earned anything in 30 days; median $159/mo among earners",
+    "url": "https://stringers.io/en/stats/indie-revenue.html",
+    "score": 400,
+    "source": "web",
+    "source_score": 400,
+    "ts": 1765900000,
+    "facts": [
+      "11.2% of products make >$1,000/mo; top 1% >$67K/mo",
+      "Data covers Stripe/RevenueCat public revenue, not self-reports"
+    ]
+  },
+  {
+    "title": "GitHub Unwrapped: any GitHub profile as an animated story, no login (59 pts on HN)",
+    "url": "https://github-unwrapped.netlify.app",
+    "score": 59,
+    "source": "hackernews",
+    "source_score": 59,
+    "ts": 1766000000,
+    "facts": [
+      "Content service built on public data — one-time purchase + SEO wedge",
+      "Validates 'public data -> story content' as a sellable format"
+    ]
+  },
+  {
+    "title": "Product Hunt launch: ElevenLabs Voice Changer v2 — Swap your voice but keep your emotion and timing",
+    "url": "https://www.producthunt.com/products/elevenlabs",
+    "score": 300,
+    "source": "producthunt",
+    "source_score": 300,
+    "ts": 1797508231,
+    "facts": [
+      "launched on Product Hunt 2026-12-17",
+      "ElevenLabs Voice Changer v2 (live-verified feed entry)"
+    ]
+  },
+  {
+    "title": "Product Hunt launch: polystatus.dev — A free status page for your site in seconds",
+    "url": "https://www.producthunt.com/products/polylane",
+    "score": 300,
+    "source": "producthunt",
+    "source_score": 300,
+    "ts": 1797363296,
+    "facts": [
+      "launched on Product Hunt 2026-12-15",
+      "Status-page wedge: free hook -> paid tiers (live-verified feed entry)"
+    ]
+  }
+]

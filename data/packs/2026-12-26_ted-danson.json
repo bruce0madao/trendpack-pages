@@ -1,0 +1,64 @@
+{
+  "topic": {
+    "title": "ted danson",
+    "url": "https://trends.google.com/trending?geo=US",
+    "source": "googletrends:US",
+    "score": 0.55,
+    "facts": [
+      "trending in US"
+    ]
+  },
+  "tier": "FREE",
+  "generator": "template",
+  "platforms": {
+    "x": {
+      "platform": "x",
+      "char_limit": 280,
+      "posts": [
+        "ted danson — the numbers that matter, before everyone else explains it badly. 🧵",
+        "[1/3] What happened: trending in US. Source: https://trends.google.com/trending?geo=US",
+        "[2/3] Why it matters: solo builders who move on the second-order effect win the quarter. One action beats ten opinions.",
+        "[3/3] Our take: watch the next 48h of follow-up. The follow-on is where the opportunity hides. Follow for the daily breakdown. via TrendPack"
+      ],
+      "all_within_limit": true
+    },
+    "instagram": {
+      "platform": "instagram",
+      "char_limit": 2200,
+      "caption": "🚨 ted danson\n\nWhat actually happened:\n• trending in US\n\nWhy you should care: the second-order effect is where solo creators get asymmetric wins this quarter.\nFull breakdown: https://trends.google.com/trending?geo=US\n\n#aitools #indiehacker #buildinpublic #technews #sideproject #AIagent #SaaS #makers via TrendPack",
+      "within_limit": true
+    },
+    "youtube": {
+      "platform": "youtube",
+      "char_limit": 100,
+      "titles": [
+        "ted danson — what it means for solo builders",
+        "Why 'ted danson' is the story of the week (and what to do about it)"
+      ],
+      "script_60s": [
+        "0-8s HOOK: ted danson — what it means for solo builders",
+        "8-25s SETTING: trending in US (https://trends.google.com/trending?geo=US)",
+        "25-50s CORE: three implications — pricing, distribution, defensibility. Each = one concrete action.",
+        "50-60s CTA: 'New pack every morning — follow so you see the next one first.'"
+      ],
+      "titles_within_limit": true
+    },
+    "tiktok": {
+      "platform": "tiktok",
+      "char_limit": 150,
+      "hooks": [
+        "Stop scrolling — ted danson. Here's the 10-second version. 👀",
+        "Nobody is talking about THIS angle of ted danson, but it changes the math.",
+        "POV: you saw ted danson before it hit the front page. Here's the play."
+      ],
+      "outline_30s": [
+        "beat1 (0-2s): hook on screen + first fact",
+        "beat2 (2-8s): what happened — one number, one source",
+        "beat3 (8-15s): why it matters to YOU (viewer POV)",
+        "beat4 (15-22s): the one concrete action",
+        "beat5 (22-30s): CTA + 'follow for the daily breakdown'"
+      ],
+      "within_limit": true
+    }
+  }
+}

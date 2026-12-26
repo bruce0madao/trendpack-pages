@@ -1,0 +1,11 @@
+{
+  "name": "Maverick Money Desk",
+  "tone": "punchy, data-first, zero AI-slop; every claim carries a number or a source",
+  "audience": "solo builders + content creators hunting asymmetric opportunities",
+  "hashtags": [
+    "#aitools", "#indiehacker", "#buildinpublic", "#technews",
+    "#sideproject", "#AIagent", "#SaaS", "#makers"
+  ],
+  "banned_words": ["game-changer", "revolutionary", "unleash", "game changer"],
+  "cta_style": "dry, one line, no exclamation spam"
+}

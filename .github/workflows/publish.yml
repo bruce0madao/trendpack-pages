@@ -1,0 +1,39 @@
+name: daily-publish
+
+# Daily: live hot-topic scan -> content packs -> static site (GitHub Pages, free).
+# Template mode (no LLM key needed); all live sources have fixture fallback,
+# so the run never hard-fails on network issues.
+
+on:
+  schedule:
+    - cron: "0 1 * * *" # 01:00 UTC = 09:00 Beijing
+  workflow_dispatch: {}
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate today's packs (live scan, fixture fallback)
+        run: python main.py --once
+
+      - name: Build static site
+        run: python sitegen.py
+
+      - name: Commit + push site/packs
+        run: |
+          git config user.name "trendpack-bot"
+          git config user.email "41886350+bruce0madao@users.noreply.github.com"
+          git remote set-url origin https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}
+          git add site data
+          if git diff --cached --quiet; then
+            echo "no changes today"
+          else
+            git commit -m "publish: daily packs + site ($(date -u +%F))"
+            git push
+          fi
